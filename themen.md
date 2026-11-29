@@ -42,3 +42,14 @@ Jede Ausgabe trägt hier ihre Meldungen ein. Vor jeder neuen Ausgabe lesen, dami
 - Buchstabe: D (D wie Dreidel)
 - Mitmachen: Malfläche (Flammen auf die Chanukkia malen)
 - Hebräisch: Schamasch (Diener, die Kerze, mit der die Chanukkakerzen angezündet werden; juedische-allgemeine.de)
+
+## 2026-11-29
+- Feste: 1. Advent heute, erste Kerze am Adventskranz, Advent heißt Ankunft, erster Kranz 1839 in Hamburg (Wichern), Wagenrad mit 24 Kerzen (zdfheute.de)
+- Wissen: Eichhörnchen im Winter, kein Winterschlaf, nur wenige Stunden aktiv, Vorratsdepots mit Nüssen und Samen, Kobel als Nest (nabu.de)
+- Himmel: Saturn abends hoch im Süden, ab 1.12. (Letztes Viertel) mondfreie Abende (sterngucker.de)
+- Wusstest du: Eichhörnchenschwanz etwa 20 cm, deckt das schlafende Tier zu (nabu.de)
+- Witz: Rote oder grüne Kerze (Keine, beide brennen kürzer)
+- Wetter: Frankfurt am Main, 2 Grad, nachts 0 Grad, zeitweise leichter Regen, 90 % Regen (wetter.com, Tageszeile So 29.11.)
+- Buchstabe: E (E wie Eichhörnchen)
+- Mitmachen: Zählen (7 versteckte Nüsse)
+- Hebräisch: Ner (Licht, Kerze; aus dem Segensspruch "lehadlik ner schel chanukka", juedische-allgemeine.de)
