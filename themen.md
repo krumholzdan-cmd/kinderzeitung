@@ -52,4 +52,4 @@ Jede Ausgabe trägt hier ihre Meldungen ein. Vor jeder neuen Ausgabe lesen, dami
 - Wetter: Frankfurt am Main, 2 Grad, nachts 0 Grad, zeitweise leichter Regen, 90 % Regen (wetter.com, Tageszeile So 29.11.)
 - Buchstabe: E (E wie Eichhörnchen)
 - Mitmachen: Zählen (7 versteckte Nüsse)
-- Hebräisch: Ner (Licht, Kerze; aus dem Segensspruch "lehadlik ner schel chanukka", juedische-allgemeine.de)
+- Hebräisch: Ner (Kerze, Bezug Adventskranz; pealim.com, ifcj.org. Korrigiert: zuerst fälschlich als Licht übersetzt, Licht heißt Or)
