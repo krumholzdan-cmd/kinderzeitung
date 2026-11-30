@@ -53,3 +53,14 @@ Jede Ausgabe trägt hier ihre Meldungen ein. Vor jeder neuen Ausgabe lesen, dami
 - Buchstabe: E (E wie Eichhörnchen)
 - Mitmachen: Zählen (7 versteckte Nüsse)
 - Hebräisch: Ner (Kerze, Bezug Adventskranz; pealim.com, ifcj.org. Korrigiert: zuerst fälschlich als Licht übersetzt, Licht heißt Or)
+
+## 2026-11-30
+- Feste: Barbaratag am Freitag 4.12., Barbarazweige (Kirsche, Apfel) in lauwarmes Wasser, nicht an die Heizung, blühen nach etwa drei Wochen zu Weihnachten, sollen Glück bringen (nabu.de, oekotest.de)
+- Wissen: Frösche in der Winterstarre, im Teichschlamm oder in feuchten Erdlöchern, Herz schlägt langsam, Atmung über die Haut, bis März (wissen.de, oekotest.de)
+- Himmel: Halbmond (Letztes Viertel) am 1.12. morgens, Venus hell im Südosten am Morgen, Vollmond am 24.12. (sterngucker.de, starwalk.space)
+- Wusstest du: Grasfrösche paaren sich manchmal schon im Januar unter dem Eis und rufen im eiskalten Wasser (wissen.de)
+- Witz: Großer Frosch Quak, kleiner Frosch Quäkchen
+- Wetter: Frankfurt am Main, 4 Grad, nachts 1 Grad, überwiegend stark bewölkt, 0 % Regen (wetter.com, Tageszeile Mo 30.11., Seite zeigte Stand vom Vortag)
+- Buchstabe: F (F wie Frosch)
+- Mitmachen: Labyrinth (Frosch zum Teich)
+- Hebräisch: Perach (Blume, Bezug Barbarazweig; preply.com)
