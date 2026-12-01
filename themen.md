@@ -64,3 +64,14 @@ Jede Ausgabe trägt hier ihre Meldungen ein. Vor jeder neuen Ausgabe lesen, dami
 - Buchstabe: F (F wie Frosch)
 - Mitmachen: Labyrinth (Frosch zum Teich)
 - Hebräisch: Perach (Blume, Bezug Barbarazweig; preply.com)
+
+## 2026-12-01
+- Tiere: Gorillababy im Zoo Rostock, geboren 23.11., Junge, 2 kg, Mutter Yene, Vater Kwame, noch ohne Namen, Yene entscheidet selbst, wann sie sich zeigt (wmnde.de)
+- Feste: Adventskalender, heute erstes Türchen, vor etwa 100 Jahren Nascherei auf Karton, Türchen seit 1920 (wissen.de, evangelisch.de)
+- Wetter/Natur: Meteorologischer Winteranfang 1.12. bis Ende Februar, kalendarischer Winter 21.12., kürzester Tag (wetter.de)
+- Wusstest du: Gorillas bauen jeden Abend ein neues Schlafnest aus Blättern und Zweigen
+- Witz: Stärkstes Tier (Die Schnecke, sie trägt ihr ganzes Haus)
+- Wetter: Frankfurt am Main, 5 Grad, nachts 2 Grad, wechselnd bewölkt, wenig Sonne, 0 % Regen (wetter.com, Tageszeile Di 01.12., Seite zeigte Stand vom Vortag)
+- Buchstabe: G (G wie Gorilla)
+- Mitmachen: Schatten finden (Gorilla)
+- Hebräisch: Choref (Winter, Bezug meteorologischer Winteranfang; pealim.com)
