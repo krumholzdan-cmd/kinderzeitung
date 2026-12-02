@@ -75,3 +75,14 @@ Jede Ausgabe trägt hier ihre Meldungen ein. Vor jeder neuen Ausgabe lesen, dami
 - Buchstabe: G (G wie Gorilla)
 - Mitmachen: Schatten finden (Gorilla)
 - Hebräisch: Choref (Winter, Bezug meteorologischer Winteranfang; pealim.com)
+
+## 2026-12-02
+- Feste: Chanukka beginnt am Freitagabend 4.12., Dreidel Spiel, Kreisel mit vier Seiten, Gummibärchen in die Mitte, Buchstaben bedeuten nichts, alles, Hälfte, zwei hineinlegen (jmberlin.de, Jüdisches Museum Berlin, Bastelbogen)
+- Himmel: Mond nach dem Letzten Viertel (1.12.) wird schmaler, Neumond am 9.12., dunkelste Nächte (sterngucker.de)
+- Wissen: Schneeflocken sind Eiskristalle mit sechs Ecken, Form hängt von Temperatur und Feuchte ab, Plättchen oder Säulchen (wetterdienst.de)
+- Wusstest du: Wilson Bentley fotografierte über 5000 Schneekristalle, keiner glich dem anderen (wetterdienst.de)
+- Witz: Was ist weiß und fliegt nach oben? Eine Schneeflocke mit Heimweh
+- Wetter: Frankfurt am Main, 4 Grad, nachts 2 Grad, stark bewölkt, vereinzelt leichter Regen, 80 % Regen (wetter.com, Tageszeile Mi 02.12., Seite zeigte Stand vom Vortag)
+- Buchstabe: H (H wie Halbmond)
+- Mitmachen: Muster fortsetzen (Schneeflocke, Dreidel)
+- Hebräisch: Sevivon (Kreisel, Bezug Dreidel; jewishmuseum.cz, Jüdisches Museum Prag, Glossar)
