@@ -86,3 +86,14 @@ Jede Ausgabe trägt hier ihre Meldungen ein. Vor jeder neuen Ausgabe lesen, dami
 - Buchstabe: H (H wie Halbmond)
 - Mitmachen: Muster fortsetzen (Schneeflocke, Dreidel)
 - Hebräisch: Sevivon (Kreisel, Bezug Dreidel; jewishmuseum.cz, Jüdisches Museum Prag, Glossar)
+
+## 2026-12-03
+- Tiere: Vier Zwergotterbabys im Zoo Heidelberg (drei Weibchen, ein Männchen, geboren 29.9.), kleinste Otter der Welt, Augen offen, erkunden Gehege, bald erste Schwimmübungen, Vater hilft bei der Pflege (zoo-heidelberg.de, Pressemitteilung 26.11.)
+- Himmel: Sternbild Orion an Winterabenden, Gürtel aus drei Sternen in einer Reihe, Beteigeuze oben links rötlich, Rigel unten rechts bläulich, mondarme dunkle Abende bis Neumond 9.12. (sterngucker.de)
+- Natur: Seidenschwänze als Wintergäste, starengroß, aus der nordasiatischen Taiga, kommen nur bei Beerenmangel, fressen Äpfel und Beeren, besonders Mistel, oft in Obstwiesen (nabu.de, Naturtipps Dezember)
+- Wusstest du: Orion liegt fast auf dem Himmelsäquator und ist von jedem bewohnten Ort der Erde zu sehen (sterngucker.de)
+- Witz: Welche Sterne kann man essen? Zimtsterne!
+- Wetter: Frankfurt am Main, 5 Grad, nachts 3 Grad, überwiegend leichter Regen, 90 % Regen (wetter.com, Tageszeile Do 03.12., Seite zeigte Stand vom Vortag; 3 Tage Seite nannte nachts 4 Grad)
+- Buchstabe: I (I wie Iglu)
+- Mitmachen: Malfläche (drei Gürtelsterne vom Orion malen)
+- Hebräisch: Majim (Wasser, Bezug Otter lernen schwimmen; pealim.com)
