@@ -97,3 +97,14 @@ Jede Ausgabe trägt hier ihre Meldungen ein. Vor jeder neuen Ausgabe lesen, dami
 - Buchstabe: I (I wie Iglu)
 - Mitmachen: Malfläche (drei Gürtelsterne vom Orion malen)
 - Hebräisch: Majim (Wasser, Bezug Otter lernen schwimmen; pealim.com)
+
+## 2026-12-04
+- Feste: Chanukka beginnt heute Abend (4.12. bis 12.12.), erstes Licht an der Chanukkia, angezündet mit dem Schamasch, jeden Abend ein Licht mehr bis acht, Latkes (Kartoffelpuffer) (muenchen.de, hessenschau.de)
+- Tiere: Bantengkalb Kemala im Kölner Zoo, Weibchen, geboren 13.11., Name bedeutet Blumenblüte, Wildrinder aus Südostasien, Kühe rotbraun, Bullen schwarz, schon auf der Außenanlage (t-online.de, Kölner Zoo)
+- Natur: Vögel füttern im Winter, Meisen mögen Sonnenblumenkerne, Amseln Haferflocken und Obst, kein Brot (quillt auf), Frost am Sonntag (nabu.de, wetter.com)
+- Wusstest du: Latkes werden in Öl gebacken, erinnert an das Öl im Tempelleuchter, das acht Tage brannte (hessenschau.de, muenchen.de)
+- Witz: Was sagt die eine Kerze zur anderen? Gehen wir heute Abend aus?
+- Wetter: Frankfurt am Main, 7 Grad, nachts 5 Grad, stark bewölkt, 0 % Regen (wetter.com, Tageszeile Fr 04.12., Seite zeigte Stand vom Vortag)
+- Buchstabe: J (J wie Jacke)
+- Mitmachen: Zählen (7 Latkes auf dem Teller)
+- Hebräisch: Or (Licht, Bezug Lichterfest Chanukka; pealim.com)
