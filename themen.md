@@ -108,3 +108,14 @@ Jede Ausgabe trägt hier ihre Meldungen ein. Vor jeder neuen Ausgabe lesen, dami
 - Buchstabe: J (J wie Jacke)
 - Mitmachen: Zählen (7 Latkes auf dem Teller)
 - Hebräisch: Or (Licht, Bezug Lichterfest Chanukka; pealim.com)
+
+## 2026-12-05
+- Forscherecke: Ein Schatz im Eis, Knopf oder Spielzeug im Becher mit Wasser einfrieren, wieder befreien, Wärme der Hände lässt Eis schmelzen (stiftung-kinder-forschen.de, Experiment Ein Stein aus Wasser)
+- Tiere: Honigbienen im Winter, Wintertraube, Wärme aus den Flugmuskeln, Bienen wechseln von außen nach innen, Honig als Futter (nabu.de)
+- Himmel: Lange Nächte, längste Nacht am 21.12. (rund 16 Stunden), Neumond am 9.12. (sterngucker.de)
+- Wusstest du: Im Winter 10.000 bis 20.000 Bienen im Stock, im Sommer bis zu 80.000 (nabu.de)
+- Witz: Warum summen Bienen? Weil sie den Text vergessen haben
+- Wetter: Frankfurt am Main, 5 Grad, nachts 0 Grad, teils sonnig, 0 % Regen (wetter.com, Tageszeile Sa 05.12., Seite zeigte Stand vom Vortag)
+- Buchstabe: K (K wie Knopf)
+- Mitmachen: Labyrinth (Biene zum Bienenstock)
+- Hebräisch: Kerach (Eis, Bezug Eisversuch; pealim.com)
