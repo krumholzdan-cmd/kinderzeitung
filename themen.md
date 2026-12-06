@@ -119,3 +119,14 @@ Jede Ausgabe trägt hier ihre Meldungen ein. Vor jeder neuen Ausgabe lesen, dami
 - Buchstabe: K (K wie Knopf)
 - Mitmachen: Labyrinth (Biene zum Bienenstock)
 - Hebräisch: Kerach (Eis, Bezug Eisversuch; pealim.com)
+
+## 2026-12-06
+- Tiere: Flusspferdbaby im Zoo Prag, geboren 8.11. im Wasser, Mutter Maruška, Vater Tchéco, erkundet mit Mama das Becken, will ins tiefe Wasser, trinkt unter Wasser und schließt Nase und Ohren, taucht zum Atmen auf (expats.cz, Meldung 1.12.)
+- Natur: Raureif und Eisblumen bei Frost, feuchte Luft kühlt ab und gefriert an Ästen und Scheiben, Muster mit Sechsecken wie Schneeflocken (nabu.de, Naturtipp Naturwunder in der kalten Jahreszeit)
+- Wissen: Warum sieht man im Winter den Atem? Warme feuchte Atemluft kühlt ab, Wasserdampf wird zu winzigen Tröpfchen (srf.ch, SRF Meteo)
+- Wusstest du: Flusspferde können nicht richtig schwimmen, sie laufen unter Wasser über den Boden
+- Witz: Was trinkt ein Schneemann am liebsten? Eistee!
+- Wetter: Frankfurt am Main, 0 Grad, nachts minus 2 Grad, wechselnd bewölkt, wenig Sonne, 0 % Regen (wetter.com, Tageszeile So 06.12., Seite zeigte Stand vom Vortag)
+- Buchstabe: L (L wie Luft)
+- Mitmachen: Schatten finden (Flusspferd)
+- Hebräisch: Kar (kalt, Bezug Frostwetter heute; ifcj.org, Hebrew Word Kar)
