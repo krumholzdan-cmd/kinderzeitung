@@ -130,3 +130,14 @@ Jede Ausgabe trägt hier ihre Meldungen ein. Vor jeder neuen Ausgabe lesen, dami
 - Buchstabe: L (L wie Luft)
 - Mitmachen: Schatten finden (Flusspferd)
 - Hebräisch: Kar (kalt, Bezug Frostwetter heute; ifcj.org, Hebrew Word Kar)
+
+## 2026-12-07
+- Wetter/Natur: Eistag in Frankfurt, Höchstwert minus 2 Grad, Eistag heißt Höchsttemperatur bleibt unter 0 Grad (Dauerfrost), morgen Regen und Schnee (wetter.com, wetterdienst.de Lexikon Eistag)
+- Tiere: Tierpark Hellabrunn München baut Anlage für zwei Große Pandas aus China, Spatenstich 3.12., Innen und Außengehege mit Bambus, Wasser, Klettermöglichkeiten, fertig bis Sommer 2028, Pandas sollen zehn Jahre bleiben (muenchen.de)
+- Wissen: Warum frieren Enten auf dem Eis nicht fest? Wundernetz in den Beinen, warmes Blut wärmt kaltes, Füße bleiben kühl, Eis schmilzt nicht (nabu.de)
+- Wusstest du: Große Pandas fressen fast nur Bambus und kauen viele Stunden am Tag
+- Witz: Was sagt ein Schneemann zum anderen? Komisch, hier riecht es nach Möhren!
+- Wetter: Frankfurt am Main, minus 2 Grad, nachts minus 4 Grad, stark bewölkt, 0 % Regen (wetter.com, Tageszeile Mo 07.12., Seite zeigte Stand vom Vortag)
+- Buchstabe: M (M wie München)
+- Mitmachen: Muster fortsetzen (Panda, Bambus)
+- Hebräisch: Dov (Bär, Bezug Pandabären in München; hebrewpod101.com)
