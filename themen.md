@@ -141,3 +141,14 @@ Jede Ausgabe trägt hier ihre Meldungen ein. Vor jeder neuen Ausgabe lesen, dami
 - Buchstabe: M (M wie München)
 - Mitmachen: Muster fortsetzen (Panda, Bambus)
 - Hebräisch: Dov (Bär, Bezug Pandabären in München; hebrewpod101.com)
+
+## 2026-12-08
+- Feste: Chanukka, heute Abend fünf Lichter an der Chanukkia, Sufganiot (Krapfen in Öl gebacken), Öl erinnert an das Ölwunder (Krug Öl brannte acht Tage im Tempel), früher ungefüllt mit Honig, später süße Füllung (juedische-allgemeine.de, Vom Wunder zum Hüftgold)
+- Tiere: Zoo Osnabrück erwartet Nachwuchs bei Asiatischen Löwen noch vor Weihnachten, Löwin Kiara, Vater Rajah, sehr selten, Kameras aufgebaut, Junge bleiben mehrere Wochen in der Wurfbox (zoo-osnabrueck.de, Meldung 1.12.)
+- Forscherecke: Wie viel Wasser ist im Schnee? Glas mit Schnee und Glas mit Wasser gleich hoch füllen, markieren, schmelzen lassen, Schneewasser steht niedriger (noe.gv.at, DIY Experimente Handbuch Winter Edition, Schneeforschung)
+- Wusstest du: Löwin ist etwa 110 Tage trächtig (zoo-osnabrueck.de)
+- Witz: Was ist ein Keks unter einem Baum? Ein schattiges Plätzchen!
+- Wetter: Frankfurt am Main, 0 Grad, nachts minus 2 Grad, anhaltend leichter Schneefall, 90 % (wetter.com, Tageszeile Di 08.12., Seite zeigte Stand vom Vortag)
+- Buchstabe: N (N wie Nase)
+- Mitmachen: Malfläche (Schneemann Augen, Nase und Mütze malen)
+- Hebräisch: Scheleg (Schnee, Bezug Schnee im Wetterbericht; pealim.com)
