@@ -152,3 +152,14 @@ Jede Ausgabe trägt hier ihre Meldungen ein. Vor jeder neuen Ausgabe lesen, dami
 - Buchstabe: N (N wie Nase)
 - Mitmachen: Malfläche (Schneemann Augen, Nase und Mütze malen)
 - Hebräisch: Scheleg (Schnee, Bezug Schnee im Wetterbericht; pealim.com)
+
+## 2026-12-09
+- Tiere: Zebrafohlen Helau im Opel Zoo Kronberg bei Frankfurt, Hengstfohlen, geboren 11.11. zu Faschingsbeginn, Mutter Helena, läuft mit der Herde auf der Anlage Afrika Savanne mit Giraffen, Gnus und Impalas (wnoz.de, dpa, Meldung 8.12.)
+- Feste: Luciafest am Sonntag 13.12. in Schweden, weiße Kleider, Lucia mit Kerzenkranz auf dem Kopf, Luciazüge mit Liedern, Licht in der dunklen Jahreszeit (sonntagsblatt.de)
+- Natur: Rotkehlchen singt auch im Winter und nachts, auch Weibchen singen, orange Brust und Kehle, Teilzieher, manche bleiben im Winter hier (nabu.de)
+- Heute vor: 1968, Douglas Engelbart stellt die erste Computermaus vor, Prototyp aus Holz (bitkom.org)
+- Witz: Was ist schwarz und weiß und hüpft auf und ab? Ein Zebra auf dem Trampolin!
+- Wetter: Frankfurt am Main, 4 Grad, nachts 0 Grad, überwiegend leichter Regen, 90 % Regen (wetter.com, Tageszeile Mi 09.12., Seite zeigte Stand vom Vortag)
+- Buchstabe: O (O wie orange)
+- Mitmachen: Zählen (5 Zebras)
+- Hebräisch: Geschem (Regen, Bezug Regenwetter heute; ifcj.org, Hebrew Word Geshem)
