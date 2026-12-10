@@ -163,3 +163,14 @@ Jede Ausgabe trägt hier ihre Meldungen ein. Vor jeder neuen Ausgabe lesen, dami
 - Buchstabe: O (O wie orange)
 - Mitmachen: Zählen (5 Zebras)
 - Hebräisch: Geschem (Regen, Bezug Regenwetter heute; ifcj.org, Hebrew Word Geshem)
+
+## 2026-12-10
+- Tiere: Seltene Wintergäste, Winterammer aus Nordamerika am 30.11. in einem Garten in Bottrop, erster Nachweis in Deutschland, viele Vogelbeobachter reisen an; Nordische Schwanzmeisen mit ganz weißem Kopf als Wintergäste (nabu.de, Meldung 4.12.)
+- Wissen: Fische unter dem Eis, wechselwarm, ziehen sich ins tiefere Wasser mit 4 Grad zurück, Stoffwechsel auf Sparflamme, wenig Sauerstoffbedarf (beobachter.ch)
+- Sport: Handball EM der Frauen, Deutschland schlägt Serbien 33:13, Hauptrunde in Kattowitz (Polen) ab Freitag gegen Polen (zdfheute.de, Meldung 6.12.)
+- Wusstest du: Fische haben keine Augenlider und schlafen mit offenen Augen
+- Witz: Warum spielen Fische nie Handball? Weil sie Angst vor dem Netz haben!
+- Wetter: Frankfurt am Main, 9 Grad, nachts 5 Grad, anhaltend leichter Regen, 90 % Regen (wetter.com, Tageszeile Do 10.12., Seite zeigte Stand vom Vortag)
+- Buchstabe: P (P wie Polen)
+- Mitmachen: Labyrinth (Winterammer zum Futterhaus)
+- Hebräisch: Dag (Fisch, Bezug Fische im Teich; pealim.com)
