@@ -174,3 +174,14 @@ Jede Ausgabe trägt hier ihre Meldungen ein. Vor jeder neuen Ausgabe lesen, dami
 - Buchstabe: P (P wie Polen)
 - Mitmachen: Labyrinth (Winterammer zum Futterhaus)
 - Hebräisch: Dag (Fisch, Bezug Fische im Teich; pealim.com)
+
+## 2026-12-11
+- Tiere: Faultierbaby im Zoo Schwerin, Zweifingerfaultier, geboren 16.11. im Humboldthaus, Mutter Amy, Vater Alvin, klammert sich am Bauch der Mutter fest, anfangs zusätzlich Milch vom Tierpflegeteam, jetzt versorgt Amy es allein (nordkurier.de, Meldung 9.12.)
+- Feste: Chanukka letzter Abend, alle acht Lichter brennen, Anzünden wenn die ersten Sterne zu sehen sind, neue Kerze zuerst (juedische-allgemeine.de, Von links nach rechts)
+- Natur: Vogelnester in kahlen Bäumen gut sichtbar, Drosselnester mit Lehm ausgekleidet, immer mehr Weißstörche bleiben im Winter in Deutschland (nabu.de, Naturtipps Dezember)
+- Heute vor: 1972, Apollo 17 landet auf dem Mond, zwei Astronauten fahren mit dem Mondauto (nasa.gov, dlr.de)
+- Witz: Was macht ein Faultier am Frühstückstisch? Es hängt ab!
+- Wetter: Frankfurt am Main, 6 Grad, nachts 3 Grad, teils sonnig, vereinzelt leichter Regen, windig, 90 % Regen (wetter.com, Tageszeile Fr 11.12., Seite zeigte Stand vom Vortag)
+- Buchstabe: R (R wie Regen)
+- Mitmachen: Schatten finden (Faultier)
+- Hebräisch: Chalav (Milch, Bezug Kakao zum Frühstück und Milch für das Faultierbaby; pealim.com)
