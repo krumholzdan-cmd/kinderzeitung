@@ -185,3 +185,14 @@ Jede Ausgabe trägt hier ihre Meldungen ein. Vor jeder neuen Ausgabe lesen, dami
 - Buchstabe: R (R wie Regen)
 - Mitmachen: Schatten finden (Faultier)
 - Hebräisch: Chalav (Milch, Bezug Kakao zum Frühstück und Milch für das Faultierbaby; pealim.com)
+
+## 2026-12-12
+- Tiere: Grauhand Nachtaffenbaby im Zoo Neuwied, im Nachttierbereich der Prinz Maximilian zu Wied Halle, klammert sich meist an den Rücken des Vaters, bei Nachtaffen betreut vor allem das Männchen die Jungtiere, nicht leicht zu entdecken, fünf Nachtaffen im Zoo (ak-kurier.de, antenne-koblenz.de, Meldung 11.12.)
+- Forscherecke (Umwelt): Wasserhahn zu beim Zähneputzen, bei laufendem Hahn fließen bis zu 10 Liter pro Minute ungenutzt weg, Becher zum Ausspülen, Hahn zu beim Händeeinseifen (noe.gv.at, ForscheN Magazin Wasser)
+- Natur: Misteln als grüne Kugeln in kahlen Bäumen, Halbschmarotzer auf Ästen, immergrün, weiße Beeren, Vögel (Misteldrossel, Seidenschwanz) verbreiten die Samen, die an der Rinde kleben bleiben (nabu.de, Pflanzenporträt Laubholzmistel)
+- Wusstest du: Nachtaffen haben sehr große Augen und sehen damit im Dunkeln gut
+- Witz: Was ist gelb und kann nicht schwimmen? Ein Bagger, er hat nur einen Arm!
+- Wetter: Frankfurt am Main, 5 Grad, nachts 3 Grad, wenig Sonne, vereinzelt leichter Regen, 80 % Regen (wetter.com, Tageszeile Sa 12.12., Seite zeigte Stand vom Vortag)
+- Buchstabe: S (S wie Seife)
+- Mitmachen: Muster fortsetzen (Mond, Stern)
+- Hebräisch: Laila (Nacht, Bezug Nachtaffen; pealim.com, layla)
