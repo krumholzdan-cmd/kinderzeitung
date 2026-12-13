@@ -196,3 +196,14 @@ Jede Ausgabe trägt hier ihre Meldungen ein. Vor jeder neuen Ausgabe lesen, dami
 - Buchstabe: S (S wie Seife)
 - Mitmachen: Muster fortsetzen (Mond, Stern)
 - Hebräisch: Laila (Nacht, Bezug Nachtaffen; pealim.com, layla)
+
+## 2026-12-13
+- Tiere: Koalababy in der Wilhelma Stuttgart (Terra Australis), im Frühjahr geboren, Mutter Auburn, wagt sich erstmals aus dem Beutel, zeigt sich den Besuchern; Joeys bei der Geburt so groß wie Gummibärchen (stuttgarter-nachrichten.de, Meldung 4.12.; stuttgarter-zeitung.de)
+- Himmel: Geminiden Höhepunkt, Nächte 13./14. und 14./15.12., kein Fernrohr nötig, dunkler Ort, klarer Himmel nötig, Name vom Sternbild Zwillinge (sonntagsblatt.de; Fortsetzung zu 26.11.)
+- Natur: An milden Dezembertagen blühen manchmal noch Gänseblümchen, Wintermücken tanzen im Sonnenlicht, Christrose (Schwarze Nieswurz) blüht im Winter (nabu.de, Naturtipps Dezember)
+- Heute vor: 1934, erste Bildergeschichte „Vater und Sohn“ von e.o.plauen (juedische-allgemeine.de, infranken.de Kalenderblatt)
+- Witz: Was liegt am Strand und spricht ganz undeutlich? Eine Nuschel!
+- Wetter: Frankfurt am Main, 9 Grad, nachts 2 Grad, meist stark bewölkt, vereinzelt leichter Regen, 90 % Regen (wetter.com, Tageszeile So 13.12., Seite zeigte Stand vom Vortag)
+- Buchstabe: T (T wie tanzen)
+- Mitmachen: Malfläche (Sternschnuppen an den Nachthimmel malen)
+- Hebräisch: Kochav (Stern, Bezug Sternschnuppen am Nachthimmel; pealim.com, Word of the day Space)
