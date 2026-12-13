@@ -194,6 +194,106 @@
   .choice.wrong { opacity: .35; }
   @media print { .choice.right, .choice.wrong { background: #fff; opacity: 1; border-color: #2b2622; } }
   @media screen and (max-width: 820px) { .choice { min-width: 44px; height: 44px; font-size: 18px; border-radius: 22px; } .choice svg { height: 34px; } }
+
+  /* ===== Design v3: bunt und knallig (Kästen, Kopfstreifen, Schatten) ===== */
+  html, body { background: #ffd84d; }
+  @media screen { body { background: #ffd84d radial-gradient(#f2b705 1.6px, transparent 1.7px) 0 0 / 18px 18px; } }
+  .page { background: #fffaf0; }
+
+  /* Kopf: kräftiges Rot mit Konfetti */
+  .masthead { position: relative; overflow: hidden; background: #ff4f3a; border: 1mm solid #1d1a2e; border-radius: 5mm; box-shadow: 1.6mm 1.6mm 0 #1d1a2e; }
+  .masthead::before { content: ""; position: absolute; inset: 0; pointer-events: none;
+    background:
+      radial-gradient(circle at 12% 20%, #ffd84d 0 1.6mm, transparent 1.7mm),
+      radial-gradient(circle at 38% 85%, #3ec7f2 0 1.2mm, transparent 1.3mm),
+      radial-gradient(circle at 63% 14%, #7be07b 0 1.3mm, transparent 1.4mm),
+      radial-gradient(circle at 74% 80%, #ffd84d 0 1mm, transparent 1.1mm),
+      radial-gradient(circle at 52% 50%, #ff9ad5 0 0.9mm, transparent 1mm); }
+  .masthead > * { position: relative; }
+  .masthead, .lead, .row { flex-shrink: 0; }
+  .masthead svg rect { fill: #ffd84d; }
+  .title { color: #fff; text-shadow: 0.9mm 0.9mm 0 #1d1a2e; letter-spacing: 1pt; }
+  .subtitle { color: #fff; font-weight: 600; }
+  .datebox { background: #fff; color: #1d1a2e; border: 0.8mm solid #1d1a2e; border-radius: 4mm; padding: 1.5mm 3mm; transform: rotate(2deg); box-shadow: 1mm 1mm 0 #1d1a2e; flex: none; white-space: nowrap; }
+  .title { font-size: 31pt; }
+  .datebox .today { color: #ff4f3a; }
+  .datebox .season { background: #7be07b; }
+
+  /* Alle Kästen: dicke Kontur, harter Schatten */
+  .lead, .card, .box { border: 0.9mm solid #1d1a2e !important; border-radius: 5mm; box-shadow: 1.4mm 1.4mm 0 #1d1a2e; }
+  h2, .box h3 { color: #1d1a2e !important; }
+  .tag { font-size: 9.5pt; padding: 0.8mm 3mm; border: 0.6mm solid #1d1a2e; box-shadow: 0.6mm 0.6mm 0 #1d1a2e; transform: rotate(-3deg); }
+
+  /* Hauptgeschichte: knalliges Grün, Bild als Sticker */
+  .lead { background: #7be07b !important; }
+  .lead h2 { font-size: 22pt; }
+  .lead svg { background: #fff; border: 0.8mm solid #1d1a2e; border-radius: 4mm; transform: rotate(-2deg); box-shadow: 1mm 1mm 0 #1d1a2e; }
+  .lead .tag { background: #1d1a2e !important; color: #7be07b; }
+
+  /* Karten: kräftige Flächen */
+  .row .card:nth-child(1) { background: #b9a8ff !important; transform: rotate(-0.6deg); }
+  .row .card:nth-child(2) { background: #ffb35c !important; transform: rotate(0.6deg); }
+  .row .card .tag { background: #1d1a2e !important; color: #fff; }
+  .card h2 { font-size: 15pt; }
+
+  /* Untere Kästen: Kopfstreifen in Rubrikfarbe */
+  .grid3 .box { background: #fff !important; padding-top: 0; overflow: hidden; }
+  .grid3 .box h3 { margin: 0 -4mm 2mm; padding: 1.6mm 4mm; color: #fff !important; border-bottom: 0.9mm solid #1d1a2e; font-size: 12pt; }
+  .grid3.small .box h3 { margin: 0 -3.5mm 1.5mm; padding: 1.4mm 3.5mm; }
+  .wx h3 { background: #3ec7f2; } .abc h3 { background: #ff4f3a; } .play h3 { background: #2fbf71; }
+  .fact2 { border-style: solid !important; border-color: #1d1a2e !important; } .fact2 h3 { background: #ffb000; color: #1d1a2e !important; }
+  .joke h3 { background: #ff5fb8; } .question h3 { background: #8a5cf6; }
+  .wx .temp { font-size: 26pt; color: #ff4f3a; text-shadow: 0.6mm 0.6mm 0 #1d1a2e; }
+  .wx .tip { color: #1d1a2e; background: #ffd84d; border-radius: 2mm; padding: 0.6mm 2mm; display: inline-block; }
+  .abc .word b, .abc b { color: #ff4f3a; }
+  .joke .q, .question p { color: #1d1a2e; }
+
+  .footer { color: #5a5470; }
+  .download a { background: #ff4f3a; box-shadow: 4px 4px 0 #1d1a2e; border-color: #1d1a2e; }
+  .reset { background: #ffd84d; border-color: #1d1a2e; box-shadow: 0.6mm 0.6mm 0 #1d1a2e; }
+  .choice { box-shadow: 0.6mm 0.6mm 0 #1d1a2e; }
+
+  @media screen and (max-width: 820px) {
+    .datebox { transform: none; }
+    .row .card:nth-child(1), .row .card:nth-child(2) { transform: none; }
+    .lead, .card, .box { box-shadow: 5px 5px 0 #1d1a2e; }
+    .grid3 .box h3 { margin: 0 -16px 10px; padding: 8px 16px; font-size: 18px; }
+    .title { text-shadow: 3px 3px 0 #1d1a2e; }
+  }
+
+  @media print {
+    .title { font-size: 29pt; } .subtitle { font-size: 10pt; white-space: nowrap; }
+    .masthead { padding: 2mm 4mm; } .datebox { padding: 1mm 2.5mm; line-height: 1.25; }
+    .lead svg { width: 44mm; } .card svg { width: 30mm; } .page { gap: 2.6mm; }
+    .lead h2 { font-size: 19pt; } .card h2 { font-size: 13.5pt; }
+    .lead { padding: 2.5mm 4mm; } .card { padding: 3mm 4mm; }
+    .grid3 .box h3 { padding: 1.2mm 4mm; margin-bottom: 1.5mm; }
+    .grid3.small .box h3 { padding: 1.1mm 3.5mm; }
+  }
+
+  /* Animierte Tasse, nur am Bildschirm */
+  @media screen and (prefers-reduced-motion: no-preference) {
+    .masthead svg { overflow: visible; animation: kk-hop 4s ease-in-out infinite; transform-origin: 50% 100%; }
+    .masthead svg path:first-of-type { animation: kk-steam 2.4s ease-in-out infinite; }
+    .masthead svg circle:nth-of-type(1), .masthead svg circle:nth-of-type(2) { transform-box: fill-box; transform-origin: center; animation: kk-wink 4s ease-in-out infinite; }
+    @keyframes kk-hop {
+      0%, 70%, 100% { transform: translateY(0) rotate(0); }
+      76% { transform: translateY(-3mm) rotate(-6deg); }
+      82% { transform: translateY(0) rotate(0); }
+      86% { transform: translateY(-1.2mm) rotate(4deg); }
+      90% { transform: translateY(0) rotate(0); }
+    }
+    @keyframes kk-steam {
+      0% { transform: translateY(4px); opacity: 0; }
+      30% { opacity: 1; }
+      70% { opacity: .8; }
+      100% { transform: translateY(-8px); opacity: 0; }
+    }
+    @keyframes kk-wink {
+      0%, 74%, 82%, 100% { transform: scaleY(1); }
+      77%, 79% { transform: scaleY(.12); }
+    }
+  }
 </style>
 </head>
 <body>
