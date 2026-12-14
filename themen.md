@@ -207,3 +207,14 @@ Jede Ausgabe trägt hier ihre Meldungen ein. Vor jeder neuen Ausgabe lesen, dami
 - Buchstabe: T (T wie tanzen)
 - Mitmachen: Malfläche (Sternschnuppen an den Nachthimmel malen)
 - Hebräisch: Kochav (Stern, Bezug Sternschnuppen am Nachthimmel; pealim.com, Word of the day Space)
+
+## 2026-12-14
+- Tiere: Weißkopfsaki Jungtier im Haus des Meeres Wien, versteckte sich lange im dichten Fell der Mutter, übt erste Kletter und Sprungversuche, lebt im Tropenhaus (wienerbezirksblatt.at, Meldung 12.12.)
+- Feste: Christkindpostfiliale Engelskirchen, Wunschzettel und Briefe an „An das Christkind, 51777 Engelskirchen“, Brief muss spätestens 5 Tage vor Heiligabend (19.12.) ankommen, persönliche Antwort (deutschepost.de)
+- Natur: Wo Marienkäfer überwintern, Mauerritzen, Dachsparren, tief im Laubhaufen, zwischen Fenstern, bis Frühjahr in Ruhe lassen; Zitronenfalter mit einer Art Frostschutzmittel im Blut (nabu.de, So überwintern Insekten im Garten)
+- Wusstest du: Weißkopfsakis, Männchen schwarz mit heller Gesichtszeichnung, Weibchen graubraun (wienerbezirksblatt.at)
+- Witz: Welcher Bus fährt über das Meer? Ein Kolumbus!
+- Wetter: Frankfurt am Main, 7 Grad, nachts 6 Grad, zeitweise leichter Regen, 90 % Regen (wetter.com, Tageszeile Mo 14.12., Seite zeigte Stand vom Vortag)
+- Buchstabe: U (U wie Umschlag)
+- Mitmachen: Zählen (6 Marienkäfer im Laub)
+- Hebräisch: Kof (Affe, Bezug Affenbaby in Wien; pealim.com)
