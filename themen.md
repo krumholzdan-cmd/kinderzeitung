@@ -218,3 +218,14 @@ Jede Ausgabe trägt hier ihre Meldungen ein. Vor jeder neuen Ausgabe lesen, dami
 - Buchstabe: U (U wie Umschlag)
 - Mitmachen: Zählen (6 Marienkäfer im Laub)
 - Hebräisch: Kof (Affe, Bezug Affenbaby in Wien; pealim.com)
+
+## 2026-12-15
+- Tiere: Wintergoldhähnchen, kleinster und leichtester Vogel Europas, 5 bis 6 g, 8 bis 9 cm, gelber oder oranger Scheitel mit schwarzen Streifen, im Winter auch in Parks und Gärten, Ruf sri sri sri (nabu.de, Vogelporträt)
+- Feste: Weihnachtsplätzchen, alter Brauch, Kelten backten zur Wintersonnenwende flache Brote aus Mehl und Honig in Tierform, später kleine süße Gebäcke aus Klöstern zum Verschenken, Ausstecher wie Rentier (sonntagsblatt.de)
+- Sport: Handball EM der Frauen, Fortsetzung, DHB Frauen fünf Siege in fünf Spielen, 23:22 gegen Frankreich, Dienstag gegen Kroatien, Halbfinale möglich (zdfheute.de, Meldung 13.12.; sport1.de)
+- Heute vor: 1965, Gemini 6 und Gemini 7, erstes Rendezvous zweier bemannter Raumschiffe im All (nasa.gov, space.com)
+- Witz: Warum fliegen Vögel im Winter in den Süden? Weil Laufen viel zu weit ist!
+- Wetter: Frankfurt am Main, 9 Grad, nachts 7 Grad, stark bewölkt, 0 % Regen (wetter.com, Tageszeile Di 15.12., Seite zeigte Stand vom Vortag)
+- Buchstabe: V (V wie Vogel)
+- Mitmachen: Labyrinth (Goldhähnchen zur Fichte)
+- Hebräisch: Zipor (Vogel, Bezug Wintergoldhähnchen; pealim.com, tzipor)
