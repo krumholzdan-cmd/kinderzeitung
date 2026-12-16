@@ -229,3 +229,14 @@ Jede Ausgabe trägt hier ihre Meldungen ein. Vor jeder neuen Ausgabe lesen, dami
 - Buchstabe: V (V wie Vogel)
 - Mitmachen: Labyrinth (Goldhähnchen zur Fichte)
 - Hebräisch: Zipor (Vogel, Bezug Wintergoldhähnchen; pealim.com, tzipor)
+
+## 2026-12-16
+- Tiere: Lippenbärenbaby im Zoo Leipzig, geboren 31.10., Mutter Lina (20), Vater Subodh, etwa zwei Kilogramm, in der Mutterstube, Besucher sehen es auf einem Monitor in der Besucherhöhle (zoo-leipzig.de, Meldung 15.12.)
+- Forscherecke: Eisberge angeln, Eiswürfel in kaltem Wasser, nasser Wollfaden, Salz darauf, Salz schmilzt Eis und entzieht Wärme, Faden friert fest (Stiftung Kinder forschen, Netzwerk IHK Nürnberg, Forschen im Advent)
+- Feste: Schabbat beginnt Freitagabend, Ruhetag, zwei Kerzen kurz vor Sonnenuntergang, Challa (Hefezopf), endet Samstagabend, wenn drei Sterne zu sehen sind (planet-wissen.de)
+- Wusstest du: Lippenbären saugen Ameisen und Termiten mit ihren langen Lippen auf (zoo-leipzig.de)
+- Witz: Welchen Bären kann man essen? Den Gummibären!
+- Wetter: Frankfurt am Main, 9 Grad, nachts 6 Grad, wechselnd bewölkt, wenig Sonne, 10 % Regen (wetter.com, Tageszeile Mi 16.12., Seite zeigte Stand vom Vortag)
+- Buchstabe: W (W wie Wasser)
+- Mitmachen: Schatten finden (Lippenbär)
+- Hebräisch: Melach (Salz, Bezug Eisberge angeln mit Salz; pealim.com)
