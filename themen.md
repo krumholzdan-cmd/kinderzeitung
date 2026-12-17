@@ -240,3 +240,14 @@ Jede Ausgabe trägt hier ihre Meldungen ein. Vor jeder neuen Ausgabe lesen, dami
 - Buchstabe: W (W wie Wasser)
 - Mitmachen: Schatten finden (Lippenbär)
 - Hebräisch: Melach (Salz, Bezug Eisberge angeln mit Salz; pealim.com)
+
+## 2026-12-17
+- Himmel: Supermond an Heiligabend, Vollmond 24.12. um 2:28 Uhr, Mond besonders erdnah, wirkt etwa 6 % größer und heller, Aufgang am Abend im Nordosten, kurz nach Aufgang am größten, kann orange schimmern (infranken.de, Fortsetzung zu 24.11.)
+- Tiere: Rentiere im Winter, Fell mit Luftpolstern, spreizbare Hufe geben Halt im Schnee, Augen im Winter dunkelblau, Klickgeräusche beim Gehen (SRF Kids, 7 Fun Facts über Rentiere)
+- Feste: Weihnachtsbaum, Brauch seit 16./17. Jahrhundert, älteste Quelle aus Straßburg, früher Äpfel, Zucker, Süßigkeiten und Papierfiguren, Kerzen erst um 1730 (wissen.de)
+- Heute vor: 1903, erster Motorflug der Brüder Wright, Flyer I, 12 Sekunden, 36 Meter, Kitty Hawk (aerointernational.de, wissen.de)
+- Witz: Wann hat der Mond keinen Hunger mehr? Wenn er voll ist!
+- Wetter: Frankfurt am Main, 8 Grad, nachts 3 Grad, stark bewölkt, 0 % Regen (wetter.com, Tageszeile Do 17.12., Seite zeigte Stand vom Vortag)
+- Buchstabe: Z (Z wie Zucker)
+- Mitmachen: Muster fortsetzen (Baum, Apfel, Apfel)
+- Hebräisch: Jareach (Mond, Bezug Supermond an Heiligabend; pealim.com, yareach)
