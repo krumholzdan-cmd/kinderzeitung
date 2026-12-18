@@ -251,3 +251,14 @@ Jede Ausgabe trägt hier ihre Meldungen ein. Vor jeder neuen Ausgabe lesen, dami
 - Buchstabe: Z (Z wie Zucker)
 - Mitmachen: Muster fortsetzen (Baum, Apfel, Apfel)
 - Hebräisch: Jareach (Mond, Bezug Supermond an Heiligabend; pealim.com, yareach)
+
+## 2026-12-18
+- Tiere: Kängurubaby im Zoo Hannover, Rotes Riesenkänguru, schaut aus dem Beutel von Mutter Hedi, zweites Jungtier, bei Geburt etwa zwei Zentimeter, hüpft in einigen Wochen ganz heraus, Bruder seit Oktober 2025 aus dem Beutel (nord24.de, dpa; radio-hannover.de, Meldung 17.12.)
+- Sport: Handball EM der Frauen, Fortsetzung, Halbfinale Deutschland gegen Ungarn heute 17:45 Uhr in Kattowitz, alle sieben Spiele gewonnen, Finale am Sonntag 20.12. (presseportal.zdf.de)
+- Feste: Winterlichter im Palmengarten Frankfurt, 5.12. bis 10.1., täglich 17 bis 21 Uhr (nicht am 24. und 31.12.), Pinguine, Eisberge und kleiner Eisbär aus Licht, zehn Meter hohe Sonne (radiofrankfurt.de, palmengarten.de)
+- Wusstest du: Kängurus springen bis zu neun Meter weit, Schwanz hilft beim Balancieren (wissen.de)
+- Witz: Was stört Kängurumamas bei Regen? Die Kinder spielen drinnen!
+- Wetter: Frankfurt am Main, 8 Grad, nachts 5 Grad, überwiegend stark bewölkt, 0 % Regen (wetter.com, 3 Tage Übersicht, Fr 18.12., Seite zeigte Stand vom Vortag abends)
+- Buchstabe: A (A wie Abend)
+- Mitmachen: Malfläche (Kängurubaby in den Beutel malen)
+- Hebräisch: Kadur (Ball, Bezug Handball Halbfinale; wiktionary.com)
