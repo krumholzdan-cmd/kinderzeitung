@@ -262,3 +262,14 @@ Jede Ausgabe trägt hier ihre Meldungen ein. Vor jeder neuen Ausgabe lesen, dami
 - Buchstabe: A (A wie Abend)
 - Mitmachen: Malfläche (Kängurubaby in den Beutel malen)
 - Hebräisch: Kadur (Ball, Bezug Handball Halbfinale; wiktionary.com)
+
+## 2026-12-19
+- Tiere: Kakaduküken im Zoo Berlin, Banks Rabenkakadu, erster gemeinsamer Nachwuchs von Beccy und Felix, leuchtend gelber Flaum, Eltern schwarz, dunkle Federn wachsen nach (zoo-berlin.de, Meldung 17.12.)
+- Sport: Handball EM der Frauen, Fortsetzung, Halbfinale 29:25 gegen Ungarn gewonnen, Finale am Sonntag 20.12. um 18 Uhr in Kattowitz gegen Frankreich, noch nie Europameister (zdfheute.de, sportschau.de)
+- Zusammenleben: Spielplatz Am Liederbach in Frankfurt Unterliederbach fertig umgebaut, Kinder haben bei der Planung mitgewirkt, Klettertürme, zwei Rutschen, Nestschaukel, Hör und Sprechtrichter, acht neue Bäume (stadtanzeiger-west.de, Meldung 18.12.; radiofrankfurt.de)
+- Heute vor: 1843, „Eine Weihnachtsgeschichte“ von Charles Dickens erscheint (tt.com, history.com)
+- Witz: Welcher Vogel macht die meisten Witze? Der Spaßvogel!
+- Wetter: Frankfurt am Main, 10 Grad, nachts 5 Grad, zeitweise leichter Regen, 90 % Regen (wetter.com, 3 Tage Übersicht, Sa 19.12., Seite mit heutigem Stand)
+- Buchstabe: B (B wie Berlin)
+- Mitmachen: Zählen (8 Küken)
+- Hebräisch: Tuki (Papagei, Bezug Kakaduküken in Berlin; wiktionary.com)
