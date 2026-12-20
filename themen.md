@@ -273,3 +273,14 @@ Jede Ausgabe trägt hier ihre Meldungen ein. Vor jeder neuen Ausgabe lesen, dami
 - Buchstabe: B (B wie Berlin)
 - Mitmachen: Zählen (8 Küken)
 - Hebräisch: Tuki (Papagei, Bezug Kakaduküken in Berlin; wiktionary.com)
+
+## 2026-12-20
+- Tiere: Wunschzettel für Tiere im Zoo Heidelberg, Elefanten wünschen sich Heunetze (Rüsseltraining), Schweine Futterbälle, an Heiligabend kleine Überraschungen für Besucher und Tiere (leimenblog.de, Meldung 11.11.; heidelberg24.de, Meldung 2.12.)
+- Forscherecke (Umwelt): Zeitung wird Geschenkpapier, alte Zeitung und Schnur statt neuem Papier und Klebeband, Sterne daraufmalen, Anlass vierter Advent (duh.de, aha-region.de)
+- Natur: Weihnachtsstern, rote Hochblätter sind keine Blüten, echte Blüten klein und gelb in der Mitte, stammt aus Mexiko, dort 2 bis 4 Meter hoch, leicht giftig (volksstimme.de, dpa, Meldung 27.11.; naturadb.de)
+- Wusstest du: Elefant saugt beim Trinken etwa einen Eimer voll Wasser in den Rüssel und spritzt es ins Maul (wissen.de)
+- Witz: Was ist groß, grau und telefoniert gern? Ein Telefant!
+- Wetter: Frankfurt am Main, 10 Grad, nachts 4 Grad, wenig Sonne, vereinzelt leichter Regen, 90 % Regen (wetter.com, Tageszeile So 20.12., Seite zeigte Stand vom Vortag)
+- Buchstabe: C (C wie Christkind)
+- Mitmachen: Labyrinth (Elefant zum Heunetz)
+- Hebräisch: Matana (Geschenk, Bezug Geschenke in Zeitung einpacken; pealim.com)
