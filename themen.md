@@ -284,3 +284,14 @@ Jede Ausgabe trägt hier ihre Meldungen ein. Vor jeder neuen Ausgabe lesen, dami
 - Buchstabe: C (C wie Christkind)
 - Mitmachen: Labyrinth (Elefant zum Heunetz)
 - Hebräisch: Matana (Geschenk, Bezug Geschenke in Zeitung einpacken; pealim.com)
+
+## 2026-12-21
+- Himmel: Wintersonnenwende und kalendarischer Winteranfang, kürzester Tag, Frankfurt Sonnenaufgang 8:21 Uhr, Sonnenuntergang 16:24 Uhr, etwa 8 Stunden, ab morgen werden die Tage langsam länger (sterngucker.de; zdfheute.de; Fortsetzung zu 01.12., heute der Tag selbst)
+- Tiere: Okapibaby Tai im Londoner Zoo, geboren 11.12., Mutter Oni, Streifen an den Beinen wie ein Zebra, nächste Verwandte der Giraffe, ausgewachsene Okapis lecken sich mit 30 cm Zunge Augen und Ohren (lessentiel.lu, Meldung 19.12.)
+- Sport: Handball EM der Frauen, Fortsetzung, Finale in Kattowitz 18:28 gegen Frankreich, Silber, erste EM Medaille seit 1994 (zdfheute.de, Meldung 20.12.)
+- Heute vor: 1913, erstes Kreuzworträtsel von Arthur Wynne in der New York World, rautenförmig (guinnessworldrecords.com)
+- Witz: Was sagt der große Stift zum kleinen Stift? Wachsmalstift!
+- Wetter: Frankfurt am Main, 6 Grad, nachts 4 Grad, stark bewölkt, vereinzelt leichter Regen, 90 % Regen (wetter.com, Tageszeile Mo 21.12., Seite zeigte Stand vom Vortag)
+- Buchstabe: D (D wie Dezember)
+- Mitmachen: Schatten finden (Okapi)
+- Hebräisch: Schemesch (Sonne, Bezug Wintersonnenwende; pealim.com, shemesh)
