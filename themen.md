@@ -295,3 +295,14 @@ Jede Ausgabe trägt hier ihre Meldungen ein. Vor jeder neuen Ausgabe lesen, dami
 - Buchstabe: D (D wie Dezember)
 - Mitmachen: Schatten finden (Okapi)
 - Hebräisch: Schemesch (Sonne, Bezug Wintersonnenwende; pealim.com, shemesh)
+
+## 2026-12-22
+- Tiere: Silbergibbon Jungtier im Twycross Zoo (Leicestershire, England), bei der Geburt rosa, silbernes Fell nach etwa zwei Wochen, Gesicht wird in den ersten drei bis sechs Monaten dunkler, Mutter säugt es, Art nur auf Java (discover.swns.com, Meldung 15.12.)
+- Himmel: Ursiden Höhepunkt 22.12., beste Nacht in Europa 22./23.12., etwa 10 Meteore pro Stunde, Radiant im Kleinen Bären nahe Kochab am Kleinen Wagen, heller zunehmender Mond, beste Zeit vor der Morgendämmerung (starwalk.space)
+- Feste: La Befana in Italien, Nacht zum 6. Januar (Dreikönigstag), füllt Schuhe und Socken mit Süßigkeiten, unartige Kinder bekommen Kohle, heute aus Zucker (planet-wissen.de, Weihnachtsbräuche in aller Welt)
+- Wusstest du: Silbergibbons leben in freier Wildbahn nur auf der Insel Java in Indonesien (discover.swns.com)
+- Witz: Warum gehen Socken nie allein spazieren? Weil sie immer ein Paar sind!
+- Wetter: Frankfurt am Main, 6 Grad, nachts 3 Grad, überwiegend stark bewölkt, 10 % Regen (wetter.com, Tageszeile Di 22.12., Seite zeigte Stand vom Vortag)
+- Buchstabe: E (E wie England)
+- Mitmachen: Muster fortsetzen (Socke, Bonbon)
+- Hebräisch: Gerev (Socke, Bezug Befana füllt Socken; pealim.com)
