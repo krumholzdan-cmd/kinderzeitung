@@ -306,3 +306,14 @@ Jede Ausgabe trägt hier ihre Meldungen ein. Vor jeder neuen Ausgabe lesen, dami
 - Buchstabe: E (E wie England)
 - Mitmachen: Muster fortsetzen (Socke, Bonbon)
 - Hebräisch: Gerev (Socke, Bezug Befana füllt Socken; pealim.com)
+
+## 2026-12-23
+- Tiere: Essbare Weihnachtsbäume im Tierpark Hellabrunn München, Tannen mit Äpfeln, Karotten, Paprika geschmückt, erstmals für Tapir Matteo, Baumstachler und Binturongs, auch Blaumaulmeerkatzen (muenchen.de, Meldung 21.12.)
+- Himmel: Vollmond als Supermond in der Nacht 23./24.12. um 2:28 Uhr, Aufgang nach Nordosten, an Heiligabend noch fast voll (heidelberg24.de; Fortsetzung zu 17.12., heute die Vollmondnacht selbst)
+- Forscherecke: Wo bleibt der Zucker? Zucker in kaltem und lauwarmem Wasser löffelweise lösen und zählen, im warmen Wasser löst sich mehr, Anlass Zucker im Kakao (technischesmuseum.at, Technisches Museum Wien)
+- Heute vor: 1986, Flugzeug Voyager landet nach neun Tagen Nonstopflug um die Welt ohne Tanken (history.com)
+- Witz: Was ist orange und wandert durch die Berge? Eine Wanderine!
+- Wetter: Frankfurt am Main, 7 Grad, nachts 5 Grad, stark bewölkt, vereinzelt leichter Regen, 90 % Regen (wetter.com, Tageszeile Mi 23.12., Seite zeigte Stand vom Vortag)
+- Buchstabe: F (F wie Futter)
+- Mitmachen: Malfläche (Baum für die Tiere schmücken)
+- Hebräisch: Ez (Baum, Bezug Weihnachtsbäume im Tierpark; pealim.com, etz)
