@@ -317,3 +317,14 @@ Jede Ausgabe trägt hier ihre Meldungen ein. Vor jeder neuen Ausgabe lesen, dami
 - Buchstabe: F (F wie Futter)
 - Mitmachen: Malfläche (Baum für die Tiere schmücken)
 - Hebräisch: Ez (Baum, Bezug Weihnachtsbäume im Tierpark; pealim.com, etz)
+
+## 2026-12-24
+- Feste: Heiligabend, Bescherung unter dem Weihnachtsbaum, Geschenke erinnern an die Gaben der Heiligen Drei Könige, Christkind bringt Geschenke heimlich und bleibt unsichtbar (wissen.de, Was geschieht an Heiligabend; uni-hamburg.de, Wer ist eigentlich das Christkind)
+- Tiere: Panzernashorn Jungtier im Chester Zoo (England), männlich, geboren 11.10., stand nach einer Stunde, Mutter Asha, Name noch offen, Besucher stimmen ab (euronews.com, Meldung 11.12.)
+- Natur: Grüne Weihnachten, laut DWD kaum Schnee, Neuschnee nur oberhalb etwa 800 bis 1000 Meter, regnerisch und mild (volksstimme.de, dpa, Meldung 20.12.)
+- Wusstest du: Panzernashorn Tragzeit 15 Monate (euronews.com)
+- Witz: Was hängt am Weihnachtsbaum und macht Muh? Eine Kuhgel!
+- Wetter: Frankfurt am Main, 9 Grad, nachts 8 Grad, zeitweise leichter Regen, 90 % Regen (wetter.com, Tageszeile Do 24.12., Seite zeigte Stand vom Vortag)
+- Buchstabe: G (G wie Geschenk)
+- Mitmachen: Zählen (7 Geschenke unter dem Baum)
+- Hebräisch: Erev (Abend, Bezug Heiligabend; pealim.com)
