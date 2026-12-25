@@ -328,3 +328,14 @@ Jede Ausgabe trägt hier ihre Meldungen ein. Vor jeder neuen Ausgabe lesen, dami
 - Buchstabe: G (G wie Geschenk)
 - Mitmachen: Zählen (7 Geschenke unter dem Baum)
 - Hebräisch: Erev (Abend, Bezug Heiligabend; pealim.com)
+
+## 2026-12-25
+- Tiere: Zwergflusspferd Jungtier im Metro Richmond Zoo (Virginia, USA), geboren 21.12., männlich, etwa 13 Pfund (rund 6 kg), Eltern Iris und Corwin, noch ohne Namen, kleiner Bruder von Poppy (geb. Dezember 2024) (abcnews.com, Meldung 24.12.)
+- Feste: Sternsinger nach Weihnachten, Kronen, Gewand, Stern, Lied an der Haustür, Segen mit Kreide an die Tür, Spenden für Kinder in anderen Ländern; bundesweite Eröffnung 29.12. in Münster (sternsinger.de, So geht Sternsingen; ms-aktuell.de)
+- Himmel: Jupiter hell am Abendhimmel, geht immer früher auf, am 27.12. gegen 6:30 Uhr Mond etwa 7 Grad neben Jupiter (sterngucker.de, Sternenhimmel im Dezember 2026)
+- Heute vor: 2021, Start des Weltraumteleskops James Webb mit Ariane 5 in Kourou am 25.12. (dlr.de)
+- Witz: Wo wohnen Katzen? Im Miezhaus!
+- Wetter: Frankfurt am Main, 12 Grad, nachts 9 Grad, stark bewölkt, 10 % Regen (wetter.com, Fr 25.12., Seite zeigte Stand vom Vortag)
+- Buchstabe: H (H wie Himmel)
+- Mitmachen: Labyrinth (Flusspferdbaby zur Mama)
+- Hebräisch: Keter (Krone, Bezug Kronen der Sternsinger; pealim.com)
