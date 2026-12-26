@@ -339,3 +339,14 @@ Jede Ausgabe trägt hier ihre Meldungen ein. Vor jeder neuen Ausgabe lesen, dami
 - Buchstabe: H (H wie Himmel)
 - Mitmachen: Labyrinth (Flusspferdbaby zur Mama)
 - Hebräisch: Keter (Krone, Bezug Kronen der Sternsinger; pealim.com)
+
+## 2026-12-26
+- Tiere: Schneeweißer Bärenstummelaffe im Zoo Duisburg, geboren 29.11., männlich, weißes Fell fördert Tantenverhalten (Gruppenmitglieder retten Jungtiere in Gefahr), Erwachsene nicht weiß, schon für Besucher zu sehen (lokalklick.eu, Meldung 23.12.)
+- Himmel: Quadrantiden, aktiv 28.12. bis 12.1., Höhepunkt 4.1. gegen 4:25 Uhr MEZ, oft helle Meteore, schmale abnehmende Mondsichel stört kaum (starwalk.space)
+- Feste: Glücksbringer zu Silvester, Schwein als Glückssymbol zum Jahreswechsel, vierblättriges Kleeblatt selten, Schornsteinfeger reinigte Kamine und verringerte Brandgefahr (sonntagsblatt.de)
+- Wusstest du: Sternschnuppe ist kein Stern, sondern ein winziges Staubkorn aus dem Weltall, das aufleuchtet
+- Witz: Was hat vier Beine und kann fliegen? Zwei Vögel!
+- Wetter: Frankfurt am Main, 11 Grad, nachts 9 Grad, stark bewölkt, 10 % Regen (wetter.com, Tageszeile Sa 26.12., Seite zeigte Stand vom Vortag)
+- Buchstabe: I (I wie Iglu)
+- Mitmachen: Schatten finden (Glücksschwein)
+- Hebräisch: Lavan (weiß, Bezug schneeweißes Affenbaby; pealim.com)
