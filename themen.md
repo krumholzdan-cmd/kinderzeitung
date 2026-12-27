@@ -350,3 +350,14 @@ Jede Ausgabe trägt hier ihre Meldungen ein. Vor jeder neuen Ausgabe lesen, dami
 - Buchstabe: I (I wie Iglu)
 - Mitmachen: Schatten finden (Glücksschwein)
 - Hebräisch: Lavan (weiß, Bezug schneeweißes Affenbaby; pealim.com)
+
+## 2026-12-27
+- Tiere: Pudu im Zoo Leipzig, neues Pudu Gehege im Bereich Feuerland seit 19.12. geöffnet, ein Südpudu Weibchen, zweitkleinste Hirschart, höchstens 45 cm Schulterhöhe, frisst Blätter, Rinde, Blüten, Früchte, Farne, lebt in Wäldern in Südchile und Argentinien (l-iz.de, Meldung 19.12.; zoo-leipzig.de, Tierseite Südpudu)
+- Himmel: Mond nah bei Jupiter am Morgen des 27.12., abnehmender Mond, Regulus in der Nähe, Mond im Westsüdwesten (whenthecurveslineup.com; Fortsetzung zu 25.12., heute der Tag selbst)
+- Forscherecke (Umwelt): Regen sammeln, Schüssel nach draußen stellen, am Abend Wassermenge anschauen, mit Regenwasser Pflanzen gießen, weiches Regenwasser für viele Pflanzen gut, Anlass Regenwetter (umweltbundesamt.de, Regenwassernutzung; technischesmuseum.at, Regenwasser sammeln)
+- Heute vor: 1831, Charles Darwin startet mit der HMS Beagle in Devonport, Reise etwa fünf Jahre (smithsonianmag.com)
+- Witz: Was ist braun, klebrig und läuft durch die Wüste? Ein Karamel!
+- Wetter: Frankfurt am Main, 7 Grad, nachts 3 Grad, wenig Sonne, vereinzelt leichter Regen, 70 % Regen (wetter.com, Tageszeile So 27.12., Seite zeigte Stand vom Vortag)
+- Buchstabe: J (J wie Jupiter)
+- Mitmachen: Muster fortsetzen (Mond, Stern, Stern)
+- Hebräisch: Ayal (Hirsch, Bezug Pudu in Leipzig; pealim.com)
