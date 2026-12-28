@@ -361,3 +361,14 @@ Jede Ausgabe trägt hier ihre Meldungen ein. Vor jeder neuen Ausgabe lesen, dami
 - Buchstabe: J (J wie Jupiter)
 - Mitmachen: Muster fortsetzen (Mond, Stern, Stern)
 - Hebräisch: Ayal (Hirsch, Bezug Pudu in Leipzig; pealim.com)
+
+## 2026-12-28
+- Natur: Winter zum Jahreswechsel, Mittwoch noch mild (8 bis 13 Grad), zu Silvester polare Kaltluft, Schnee in höheren Mittelgebirgslagen, örtlich 10 bis 20 cm, im Flachland eher Regen, abends stellenweise Schnee auch tiefer (euronews.com, Meldung 27.12., Meteorologe von daswetter.com)
+- Tiere: Füchse bellen in der Ranzzeit im Januar, Einzelgänger finden sich mit heiserem, weithin hörbarem Bellen, Junge im Frühling im Bau, Füchse auch in der Stadt (t-online.de; wissen.de, Hochzeitsnacht bei Minusgraden; nabu.de, Landflucht der Füchse)
+- Feste: Zwischen den Jahren, Tage von Heiligabend bis 6. Januar, Mondjahr zwölf Tage kürzer als Sonnenjahr, eingeschobene Tage zwischen altem und neuem Jahr, heute Verschnaufpause nach Weihnachten (wissen.de, Zwischen den Jahren: Rauhnächte und Lostage)
+- Wusstest du: Füchse fangen am liebsten Mäuse mit dem Mäusesprung (nabu.de)
+- Witz: Wie nennt man einen Schneemann im Sommer? Eine Pfütze!
+- Wetter: Frankfurt am Main, 10 Grad, nachts 7 Grad, zeitweise leichter Regen, 90 % Regen (wetter.com, Tageszeile Mo 28.12., Seite zeigte Stand vom Vortag)
+- Buchstabe: K (K wie Kälte)
+- Mitmachen: Malfläche (Schnee auf die Berge malen)
+- Hebräisch: Schual (Fuchs, Bezug Fuchsgeschichte; pealim.com, shu'al)
