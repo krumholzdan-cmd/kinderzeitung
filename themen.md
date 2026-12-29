@@ -372,3 +372,14 @@ Jede Ausgabe trägt hier ihre Meldungen ein. Vor jeder neuen Ausgabe lesen, dami
 - Buchstabe: K (K wie Kälte)
 - Mitmachen: Malfläche (Schnee auf die Berge malen)
 - Hebräisch: Schual (Fuchs, Bezug Fuchsgeschichte; pealim.com, shu'al)
+
+## 2026-12-29
+- Feste: Bundesweite Eröffnung der Sternsingeraktion heute in Münster, rund 1000 Sternsinger, 11 Uhr Gottesdienst im St. Paulus Dom, Zug durch die Innenstadt zum Prinzipalmarkt, ab 13 Uhr Spielprogramm, Motto „Gutes Essen, starke Kinder“ (ms-aktuell.de; Fortsetzung zu 25.12., heute der Tag selbst)
+- Himmel: Perihel am 3.1.2027, Erde der Sonne am nächsten (etwa 147 Mio. km), trotzdem Winter wegen geneigter Erdachse, Nordhalbkugel von der Sonne weggekippt, kurze Tage (sterngucker.de, Perihel und Aphel)
+- Natur: Stunde der Wintervögel, eine Stunde lang Vögel zählen am Futterhäuschen, im Garten, auf dem Balkon oder im Park, NABU sammelt die Zahlen für die Wissenschaft (nabu.de, Mitmachseite; Termin 2027 dort nicht genannt)
+- Heute vor: 1800, Geburt von Charles Goodyear, Vulkanisationsverfahren macht Gummi haltbar (tagesspiegel.de, dpa Kalenderblatt 29. Dezember)
+- Witz: Warum fliegen Vögel im Winter in den Süden? Zu Fuß ist es zu weit!
+- Wetter: Frankfurt am Main, 7 Grad, nachts 5 Grad, wenig Sonne, vereinzelt leichter Regen, 90 % Regen (wetter.com, Tageszeile Di 29.12., Seite zeigte Stand vom Vortag)
+- Buchstabe: L (L wie Lied)
+- Mitmachen: Zählen (6 Vögel am Futterhaus)
+- Hebräisch: Kova (Mütze, Hut, Bezug Kleidungstipp im Wetter; pealim.com)
