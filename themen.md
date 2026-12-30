@@ -383,3 +383,14 @@ Jede Ausgabe trägt hier ihre Meldungen ein. Vor jeder neuen Ausgabe lesen, dami
 - Buchstabe: L (L wie Lied)
 - Mitmachen: Zählen (6 Vögel am Futterhaus)
 - Hebräisch: Kova (Mütze, Hut, Bezug Kleidungstipp im Wetter; pealim.com)
+
+## 2026-12-30
+- Feste: Morgen ist Silvester, letzter Tag im Jahr, Name vom Gedenktag Papst Silvester I., abends altes Jahr verabschieden, um Mitternacht gemeinsam herunterzählen, Guten Rutsch und Frohes Neues (hannover.de, Warum feiern wir Silvester und Neujahr; Glossar Silvester und Neujahr)
+- Tiere: Zoo Frankfurt bittet, an Silvester das Böllerverbot rund um den Zoo zu beachten, Knallerei stresst die Zootiere (zoo-frankfurt.de, Tierische Neuigkeiten, Meldung 28.12.)
+- Himmel: Mars im Januar 2027, rötlich, geht abends auf, Mitte Januar gegen 23 Uhr im Osten, wird Woche für Woche heller, etwa 15 Grad östlich von Jupiter, Opposition 19.2. (sterngucker.de, Sternenhimmel im Januar 2027)
+- Wusstest du: Mars sieht rot aus wegen rostigem Staub
+- Witz: Was sagt der Kalender an Silvester? Meine Tage sind gezählt!
+- Wetter: Frankfurt am Main, 8 Grad, nachts 6 Grad, zeitweise leichter Regen, 90 % Regen (wetter.com, Tageszeile Mi 30.12., Seite zeigte Stand vom Vortag)
+- Buchstabe: M (M wie Mars)
+- Mitmachen: Labyrinth (Bärchen ins ruhige Haus)
+- Hebräisch: Schana (Jahr, Bezug neues Jahr an Silvester; pealim.com, shana)
