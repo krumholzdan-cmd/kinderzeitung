@@ -394,3 +394,14 @@ Jede Ausgabe trägt hier ihre Meldungen ein. Vor jeder neuen Ausgabe lesen, dami
 - Buchstabe: M (M wie Mars)
 - Mitmachen: Labyrinth (Bärchen ins ruhige Haus)
 - Hebräisch: Schana (Jahr, Bezug neues Jahr an Silvester; pealim.com, shana)
+
+## 2026-12-31
+- Feste: Silvester, wo das neue Jahr zuerst beginnt, Insel Kiritimati (Kiribati) etwa 13 Stunden vor Mitteleuropa, zuletzt Amerikanisch Samoa etwa 12 Stunden nach uns, Datumsgrenze im Pazifik (vienna.at, Silvester 2025; nationalgeographic.com, New Year map)
+- Sport: Erste Vierschanzentournee der Frauen, Auftakt 28.12. in Oberstdorf, Siegerin Eirin Maria Kvandal (Norwegen), Selina Freitag Fünfte mit 127 Metern, 31.12. Springen in Garmisch Partenkirchen (sportschau.de, Meldung 28.12.)
+- Forscherecke: Hüpfendes Konfetti, Luftballon an den Haaren reiben, über Konfetti halten, Konfetti springt hoch, Reiben lädt den Ballon elektrisch auf, Anlass Luftballons zu Silvester (VCI Nord, Versuchsanleitung Der Konfetti Sammler)
+- Heute vor: 1879, Thomas Edison zeigt öffentlich seine Glühlampe in Menlo Park und beleuchtet eine Straße (history.com)
+- Witz: Was ist rund, bunt und hat Angst vor Nadeln? Ein Luftballon!
+- Wetter: Frankfurt am Main, 7 Grad, nachts 4 Grad, wenig Sonne, vereinzelt leichter Regen und windig, 90 % Regen (wetter.com, Tageszeile Do 31.12., Seite zeigte Stand vom Vortag)
+- Buchstabe: N (N wie Neujahr)
+- Mitmachen: Schatten finden (Luftballon)
+- Hebräisch: Chadasch (neu, Bezug neues Jahr; pealim.com, chadash)
