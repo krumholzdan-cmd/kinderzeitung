@@ -405,3 +405,14 @@ Jede Ausgabe trägt hier ihre Meldungen ein. Vor jeder neuen Ausgabe lesen, dami
 - Buchstabe: N (N wie Neujahr)
 - Mitmachen: Schatten finden (Luftballon)
 - Hebräisch: Chadasch (neu, Bezug neues Jahr; pealim.com, chadash)
+
+## 2027-01-01
+- Feste: Neujahr, erster Tag im Jahr 2027, Januar nach dem römischen Gott Janus benannt, Gott der Anfänge und Türen, zwei Gesichter, eins schaut in die Vergangenheit, eins in die Zukunft (diy.org, Janus)
+- Tiere: Steinkäuze im Rhein Neckar Gebiet, Zoo Heidelberg und BUND Dossenheim wildern junge Steinkäuze aus, Brutpaare im Projektgebiet von einem bekannten Paar 2020 auf 22 im Jahr 2026 (zoo-heidelberg.de, Tierischer Jahresrückblick, Meldung 28.12.; nabu.de, Steinkauz Porträt)
+- Himmel: Venus als heller Morgenstern im Südosten, Aufgang etwa 4:20 bis 5:10 Uhr, größte westliche Elongation am 3.1., nach dem Mond hellstes natürliches Objekt am Nachthimmel (sterngucker.de, Sternenhimmel im Januar 2027; starwalk.space, Venus am Himmel)
+- Wusstest du: Steinkauz hat am Hinterkopf ein helles, augenähnliches Muster, das ein Gesicht auf der Rückseite vortäuscht (nabu.de)
+- Witz: Welches Tier springt höher als ein Haus? Jedes! Häuser können nicht springen.
+- Wetter: Frankfurt am Main, 6 Grad, nachts 3 Grad, zeitweise leichter Regen und windig, 90 % Regen (wetter.com, Tageszeile Fr 01.01., Seite zeigte Stand vom Vortag)
+- Buchstabe: O (O wie Osten)
+- Mitmachen: Muster fortsetzen (Eule, Eule, Stern)
+- Hebräisch: Janschuf (Eule, Bezug Steinkauz; pealim.com, yanshuf)
