@@ -416,3 +416,14 @@ Jede Ausgabe trägt hier ihre Meldungen ein. Vor jeder neuen Ausgabe lesen, dami
 - Buchstabe: O (O wie Osten)
 - Mitmachen: Muster fortsetzen (Eule, Eule, Stern)
 - Hebräisch: Janschuf (Eule, Bezug Steinkauz; pealim.com, yanshuf)
+
+## 2027-01-02
+- Tiere: Prinz Alfred Hirsch Jungtier Amara im Kölner Zoo, Weibchen, geboren Anfang Dezember, Name bedeutet ewige Schönheit, Art von den Philippinen (Panay, Negros), behält helle Flecken auch erwachsen, erkundet mit Mutter die Südostasienanlage (heute.at, Meldung 30.12.)
+- Feste: Dreikönigstag am 6. Januar, Königskuchen in der Schweiz, runder Kuchen aus Teigkugeln, in einer Kugel steckt Königsfigur oder Mandel, wer sie erwischt wird König oder Königin (srf.ch, SRF Kids)
+- Natur: Rehe im Winter, graubraunes Winterfell, sonst meist Einzelgänger, im Winter Gruppe namens Sprung, fressen Knospen und Blätter, Kitze mit weißen Tupfen im Sommerfell (sdw.de, Tierfaltblatt Reh)
+- Heute vor: 1959, Start der Raumsonde Luna 1, erste Sonde, die die Erdanziehung verließ und am Mond vorbeiflog (astronomy.com)
+- Witz: Warum können Gespenster so schlecht lügen? Weil man durch sie hindurchsehen kann!
+- Wetter: Frankfurt am Main, 5 Grad, nachts 2 Grad, teils sonnig, vereinzelt leichter Regen, 90 % Regen (wetter.com, Tageszeile Sa 02.01., Seite zeigte Stand vom Vortag 17:07)
+- Buchstabe: P (P wie Punkte)
+- Mitmachen: Malfläche (Punkte auf Amaras Fell malen)
+- Hebräisch: Uga (Kuchen, Bezug Königskuchen; Wiktionary, ugá)
